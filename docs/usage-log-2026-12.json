@@ -15,7 +15,9 @@
   "tx": "0x8f53736bbb715daca2b58231e0be620cf2735b75a6249eb77f7e739f0abe9066",
   "receipt_excerpt": "{\"hash\": \"0x8f53736bbb715daca2b58231e0be620cf2735b75a6249eb77f7e739f0abe9066\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0xF1680ca841121757D36943C49FF46e018FB02555\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"create_brief\\\",\\\"args\\\":[\\\"briefbound-beta-01\\\",\\\"Deliver a five-page marketing website with desktop and mobile layouts. Three rounds of layout revisions are included. Final delivery is in English only. Source files are handed over in Figma format.\\\",\\\"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\\\",\\\"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\\\"]}\"}, \"fee_value\": 378552000010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975595, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378552000010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 378552000010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94638000000000,",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:53:21.727919+00:00"
+  "recorded_at": "2026-12-11T06:53:21.727919+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-01 client approve v1",
@@ -31,7 +33,9 @@
   "tx": "0xe71f7bdfa90a507c8ebe944cd0671fbe79c20eb8ece5ee625bd146702b3b57e3",
   "receipt_excerpt": "{\"hash\": \"0xe71f7bdfa90a507c8ebe944cd0671fbe79c20eb8ece5ee625bd146702b3b57e3\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0xF1680ca841121757D36943C49FF46e018FB02555\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"approve_version\\\",\\\"args\\\":[\\\"briefbound-beta-01\\\",1]}\"}, \"fee_value\": 378542400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975603, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378542400010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 378542400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94635600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 378542400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 378542400008800, \"depositor\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\"}], \"locked_prices\": {\"g",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:53:30.235121+00:00"
+  "recorded_at": "2026-12-11T06:53:30.235121+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-01 freelancer approve v1",
@@ -47,7 +51,9 @@
   "tx": "0x0c8547523201bc60fecf102b2852bc3b812939108147c23522eb1eac23b4d887",
   "receipt_excerpt": "{\"hash\": \"0x0c8547523201bc60fecf102b2852bc3b812939108147c23522eb1eac23b4d887\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0xF1680ca841121757D36943C49FF46e018FB02555\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"approve_version\\\",\\\"args\\\":[\\\"briefbound-beta-01\\\",1]}\"}, \"fee_value\": 378547200010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975612, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378547200010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 378547200010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94636800000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 378547200010352, \"message\": 0, \"overlay\": 1552, \"primary\": 378547200008800, \"depositor\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\"}], \"locked_prices\": {\"g",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:53:38.364931+00:00"
+  "recorded_at": "2026-12-11T06:53:38.364931+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-01 adjudicate v1 #1",
@@ -65,7 +71,9 @@
   "tx": "0xcd5df1bb7068f41d50510e50914408043cdddff5c1d71be1a9f5ddfd95320584",
   "receipt_excerpt": "{\"hash\": \"0xcd5df1bb7068f41d50510e50914408043cdddff5c1d71be1a9f5ddfd95320584\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0x12A3135aB8d18630c16eCc235EbCbD9679C78F46\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"adjudicate\\\",\\\"args\\\":[\\\"briefbound-beta-01-v1-d1\\\",\\\"briefbound-beta-01\\\",1,\\\"Please adjust the hero spacing on mobile and add a Vietnamese version.\\\"]}\"}, \"fee_value\": 383154000010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975628, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 383154000010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 383154000010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 95788500000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 383154000010352, \"message\": 0, \"overlay\": 1552, \"primary\":",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:54:01.412746+00:00"
+  "recorded_at": "2026-12-11T06:54:01.412746+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "decision briefbound-beta-01-v1-d1",
@@ -107,7 +115,9 @@
   "tx": "0xd83e119eb539361963ee05cc5fe27e4db426b0c6ee337a6ed40578afb84dc84b",
   "receipt_excerpt": "{\"hash\": \"0xd83e119eb539361963ee05cc5fe27e4db426b0c6ee337a6ed40578afb84dc84b\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0x12A3135aB8d18630c16eCc235EbCbD9679C78F46\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"adjudicate\\\",\\\"args\\\":[\\\"briefbound-beta-01-v1-d2\\\",\\\"briefbound-beta-01\\\",1,\\\"Please redesign the logo from scratch and create a new brand identity.\\\"]}\"}, \"fee_value\": 383388000010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975652, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 383388000010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 383388000010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 95847000000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 383388000010352, \"message\": 0, \"overlay\": 1552, \"primary\":",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:54:36.388309+00:00"
+  "recorded_at": "2026-12-11T06:54:36.388309+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "decision briefbound-beta-01-v1-d2",
@@ -148,7 +158,9 @@
   "tx": "0x45ecb38de0353ab937ea131332036f9faf92ceffaf2e2c16680efff13344deeb",
   "receipt_excerpt": "{\"hash\": \"0x45ecb38de0353ab937ea131332036f9faf92ceffaf2e2c16680efff13344deeb\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0x12A3135aB8d18630c16eCc235EbCbD9679C78F46\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"propose_round\\\",\\\"args\\\":[\\\"briefbound-beta-01-r1\\\",\\\"briefbound-beta-01\\\",1]}\"}, \"fee_value\": 378501600010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975679, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378501600010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 378501600010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94625400000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 378501600010352, \"message\": 0, \"overlay\": 1552, \"primary\": 378501600008800, \"depositor\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\"",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:54:45.843643+00:00"
+  "recorded_at": "2026-12-11T06:54:45.843643+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-01 confirm round r1 (client)",
@@ -163,7 +175,9 @@
   "tx": "0x2551e4a5f12082ead6ff290105d3ad466374bf8dbed98386b3e44f400a956d95",
   "receipt_excerpt": "{\"hash\": \"0x2551e4a5f12082ead6ff290105d3ad466374bf8dbed98386b3e44f400a956d95\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0x12A3135aB8d18630c16eCc235EbCbD9679C78F46\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"confirm_round\\\",\\\"args\\\":[\\\"briefbound-beta-01-r1\\\"]}\"}, \"fee_value\": 378505200010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975689, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378505200010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 378505200010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94626300000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 378505200010352, \"message\": 0, \"overlay\": 1552, \"primary\": 378505200008800, \"depositor\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\"}], \"locked_prices\": {\"ge",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:54:56.006272+00:00"
+  "recorded_at": "2026-12-11T06:54:56.006272+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-01 propose amendment v2",
@@ -179,7 +193,9 @@
   "tx": "0x4e31657b59e62bcd933096ccc51531dde1ab9f5fab0d604f6558c3d0944af620",
   "receipt_excerpt": "{\"hash\": \"0x4e31657b59e62bcd933096ccc51531dde1ab9f5fab0d604f6558c3d0944af620\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0xF1680ca841121757D36943C49FF46e018FB02555\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"propose_amendment\\\",\\\"args\\\":[\\\"briefbound-beta-01\\\",\\\"Deliver a five-page marketing website with desktop and mobile layouts. Three rounds of layout revisions are included. Final delivery is in English and Vietnamese. Source files are handed over in Figma format.\\\"]}\"}, \"fee_value\": 378558000010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975700, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378558000010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 378558000010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94639500000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"ver",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:55:06.467443+00:00"
+  "recorded_at": "2026-12-11T06:55:06.467443+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-01 client approve v2",
@@ -195,7 +211,9 @@
   "tx": "0x2390471bea593da9fd65c785b9b9cde472e5c45a4d33af05cf5424da63036877",
   "receipt_excerpt": "{\"hash\": \"0x2390471bea593da9fd65c785b9b9cde472e5c45a4d33af05cf5424da63036877\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0xF1680ca841121757D36943C49FF46e018FB02555\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"approve_version\\\",\\\"args\\\":[\\\"briefbound-beta-01\\\",2]}\"}, \"fee_value\": 378550800010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975708, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378550800010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 378550800010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94637700000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 378550800010352, \"message\": 0, \"overlay\": 1552, \"primary\": 378550800008800, \"depositor\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\"}], \"locked_prices\": {\"g",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:55:14.794115+00:00"
+  "recorded_at": "2026-12-11T06:55:14.794115+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-01 freelancer approve v2",
@@ -211,7 +229,9 @@
   "tx": "0x8970a814c069319379c3ee473cbd241afa75eb7b0b2abe6f9d5cc3c654ac78f2",
   "receipt_excerpt": "{\"hash\": \"0x8970a814c069319379c3ee473cbd241afa75eb7b0b2abe6f9d5cc3c654ac78f2\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0xF1680ca841121757D36943C49FF46e018FB02555\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"approve_version\\\",\\\"args\\\":[\\\"briefbound-beta-01\\\",2]}\"}, \"fee_value\": 378552000010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975717, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378552000010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 378552000010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94638000000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 378552000010352, \"message\": 0, \"overlay\": 1552, \"primary\": 378552000008800, \"depositor\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\"}], \"locked_prices\": {\"g",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:55:23.630286+00:00"
+  "recorded_at": "2026-12-11T06:55:23.630286+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-01 adjudicate v2 (same message as v1 #1)",
@@ -229,7 +249,9 @@
   "tx": "0x59110979dbe8f9e26e6bc2acd66d96f161d0961eba76f1040693c1ef9eb92e5c",
   "receipt_excerpt": "{\"hash\": \"0x59110979dbe8f9e26e6bc2acd66d96f161d0961eba76f1040693c1ef9eb92e5c\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0x12A3135aB8d18630c16eCc235EbCbD9679C78F46\", \"data\": {\"calldata\": \"FgBUYWRqdWRpY2F0ZQRhcmdzJcQBYnJpZWZib3VuZC1iZXRhLTAxLXYyLWQxlAFicmllZmJvdW5kLWJldGEtMDERtARQbGVhc2UgYWRqdXN0IHRoZSBoZXJvIHNwYWNpbmcgb24gbW9iaWxlIGFuZCBhZGQgYSBWaWV0bmFtZXNlIHZlcnNpb24u\", \"fee_value\": 383076000010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975734, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 383076000010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 383076000010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 95769000000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 383076000010352, \"message\": 0, \"overlay\": 1552, \"",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:55:47.298180+00:00"
+  "recorded_at": "2026-12-11T06:55:47.298180+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "decision briefbound-beta-01-v2-d1",
@@ -271,7 +293,9 @@
   "tx": "0xf871746c0c0080331738e65be61a9a910bb6ce51413ea07a67868bcb4e77fb51",
   "receipt_excerpt": "{\"hash\": \"0xf871746c0c0080331738e65be61a9a910bb6ce51413ea07a67868bcb4e77fb51\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0xF1680ca841121757D36943C49FF46e018FB02555\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"create_brief\\\",\\\"args\\\":[\\\"briefbound-beta-02\\\",\\\"Design a mobile app onboarding flow with desktop and mobile layouts. Two rounds of layout revisions are included. Final delivery is in English and Japanese. Deliverables are provided as Figma frames.\\\",\\\"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\\\",\\\"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\\\"]}\"}, \"fee_value\": 378554400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975750, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378554400010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 378554400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94638600000000",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:55:56.569331+00:00"
+  "recorded_at": "2026-12-11T06:55:56.569331+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-02 client approve v1",
@@ -287,7 +311,9 @@
   "tx": "0x4c89b158021b49d00b5ceb4900282ff57a57d6c94445555ac5b2c85ef21929d8",
   "receipt_excerpt": "{\"hash\": \"0x4c89b158021b49d00b5ceb4900282ff57a57d6c94445555ac5b2c85ef21929d8\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0xF1680ca841121757D36943C49FF46e018FB02555\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"approve_version\\\",\\\"args\\\":[\\\"briefbound-beta-02\\\",1]}\"}, \"fee_value\": 378542400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796975758, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 378542400010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 378542400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94635600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 378542400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 378542400008800, \"depositor\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\"}], \"locked_prices\": {\"g",
   "outcome": "finalized",
-  "recorded_at": "2026-12-11T06:56:05.315371+00:00"
+  "recorded_at": "2026-12-11T06:56:05.315371+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-02 freelancer approve v1",
@@ -301,9 +327,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T06:56:05.316432+00:00",
   "tx": "0xd3ccc8420e9a4faa2392fe2584576f10e8069dd1124ae1fd549fffeb982562d9",
-  "outcome": "error",
-  "error": "Transaction 0xd3ccc8420e9a4faa2392fe2584576f10e8069dd1124ae1fd549fffeb982562d9 did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0xd3ccc8420e9a4faa2392fe2584576f10e8069dd1124ae1fd549fffeb982562d9\",\n  \"from_address\": \"0x5ca25",
-  "recorded_at": "2026-12-11T06:56:45.102886+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T06:56:45.102886+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-02 adjudicate v1 #1",
@@ -319,9 +346,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T06:56:45.727815+00:00",
   "tx": "0x361d3364e70e0edc32380c07cc815fc8bacc4f4df2bd4f5df4dbacef5e414423",
-  "outcome": "error",
-  "error": "Transaction 0x361d3364e70e0edc32380c07cc815fc8bacc4f4df2bd4f5df4dbacef5e414423 did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0x361d3364e70e0edc32380c07cc815fc8bacc4f4df2bd4f5df4dbacef5e414423\",\n  \"from_address\": \"0x5ca25",
-  "recorded_at": "2026-12-11T06:57:25.693822+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T06:57:25.693822+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "decision briefbound-beta-02-v1-d1",
@@ -344,9 +372,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T06:57:26.574245+00:00",
   "tx": "0x2e82aab40320a0e6c40a92a809629abcc7cb5e3aad6cac79cb463f41fb1dd72c",
-  "outcome": "error",
-  "error": "Transaction 0x2e82aab40320a0e6c40a92a809629abcc7cb5e3aad6cac79cb463f41fb1dd72c did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0x2e82aab40320a0e6c40a92a809629abcc7cb5e3aad6cac79cb463f41fb1dd72c\",\n  \"from_address\": \"0x5ca25",
-  "recorded_at": "2026-12-11T06:58:14.985642+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T06:58:14.985642+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "decision briefbound-beta-02-v1-d2",
@@ -368,9 +397,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T06:58:15.676156+00:00",
   "tx": "0x189ca038bd2bb85613ae6c1c0e85a54e379b3fe748281effe8ae7c416d594015",
-  "outcome": "error",
-  "error": "Transaction 0x189ca038bd2bb85613ae6c1c0e85a54e379b3fe748281effe8ae7c416d594015 did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0x189ca038bd2bb85613ae6c1c0e85a54e379b3fe748281effe8ae7c416d594015\",\n  \"from_address\": \"0x5ca25",
-  "recorded_at": "2026-12-11T06:58:57.021085+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T06:58:57.021085+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-02 confirm round r1 (client)",
@@ -383,9 +413,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T06:58:57.046770+00:00",
   "tx": "0x8f519b4c80863f266b3d07c0dcbeae023a75cd93896bec10c724a4771a70af14",
-  "outcome": "error",
-  "error": "Transaction 0x8f519b4c80863f266b3d07c0dcbeae023a75cd93896bec10c724a4771a70af14 did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0x8f519b4c80863f266b3d07c0dcbeae023a75cd93896bec10c724a4771a70af14\",\n  \"from_address\": \"0xFC9eD",
-  "recorded_at": "2026-12-11T06:59:36.825056+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T06:59:36.825056+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
  },
  {
   "label": "briefbound-beta-02 freelancer approve v1 (retry)",
@@ -399,9 +430,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T07:02:57.550748+00:00",
   "tx": "0x1b3bda93f137e4287d72e5c49b97cc5294eb4d501832f51e0f4050c84aa55ffd",
-  "outcome": "error",
-  "error": "Transaction 0x1b3bda93f137e4287d72e5c49b97cc5294eb4d501832f51e0f4050c84aa55ffd did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0x1b3bda93f137e4287d72e5c49b97cc5294eb4d501832f51e0f4050c84aa55ffd\",\n  \"from_address\": \"0x5ca25",
-  "recorded_at": "2026-12-11T07:03:37.052848+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T07:03:37.052848+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR"
  },
  {
   "label": "briefbound-beta-02 adjudicate v1 #1 (retry)",
@@ -417,9 +449,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T07:03:38.051851+00:00",
   "tx": "0x81c835160f6178dac1240e198d3835ca12080ff2a133517047aab667699f7ae5",
-  "outcome": "error",
-  "error": "Transaction 0x81c835160f6178dac1240e198d3835ca12080ff2a133517047aab667699f7ae5 did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0x81c835160f6178dac1240e198d3835ca12080ff2a133517047aab667699f7ae5\",\n  \"from_address\": \"0x5ca25",
-  "recorded_at": "2026-12-11T07:04:17.755210+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T07:04:17.755210+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR"
  },
  {
   "label": "decision briefbound-beta-02-v1-d1",
@@ -459,9 +492,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T07:04:18.817971+00:00",
   "tx": "0x7b869167ec17667953c7fad001a00dec9ead494302e752eaceacd7a79cee0c7d",
-  "outcome": "error",
-  "error": "Transaction 0x7b869167ec17667953c7fad001a00dec9ead494302e752eaceacd7a79cee0c7d did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0x7b869167ec17667953c7fad001a00dec9ead494302e752eaceacd7a79cee0c7d\",\n  \"from_address\": \"0x5ca25",
-  "recorded_at": "2026-12-11T07:04:58.679743+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T07:04:58.679743+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR"
  },
  {
   "label": "decision briefbound-beta-02-v1-d2",
@@ -500,9 +534,10 @@
   "expect": "success",
   "sent_at": "2026-12-11T07:04:59.607663+00:00",
   "tx": "0xe802f90580b31867ee27ee74fb276135437a0f43c3ba53e44347d8ddfd4cd997",
-  "outcome": "error",
-  "error": "Transaction 0xe802f90580b31867ee27ee74fb276135437a0f43c3ba53e44347d8ddfd4cd997 did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0xe802f90580b31867ee27ee74fb276135437a0f43c3ba53e44347d8ddfd4cd997\",\n  \"from_address\": \"0x5ca25",
-  "recorded_at": "2026-12-11T07:05:39.015554+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T07:05:39.015554+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR"
  },
  {
   "label": "briefbound-beta-02 confirm round r1 (client, retry)",
@@ -515,8 +550,9 @@
   "expect": "success",
   "sent_at": "2026-12-11T07:05:39.016658+00:00",
   "tx": "0x94f87cf9c048ca41a603514da3c40786043a45b94d10c18baacf19545c338a34",
-  "outcome": "error",
-  "error": "Transaction 0x94f87cf9c048ca41a603514da3c40786043a45b94d10c18baacf19545c338a34 did not reach 'decided' after 10 attempts (polling every 3000ms for a total of 30.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0x94f87cf9c048ca41a603514da3c40786043a45b94d10c18baacf19545c338a34\",\n  \"from_address\": \"0xFC9eD",
-  "recorded_at": "2026-12-11T07:06:18.768033+00:00"
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T07:06:18.768033+00:00",
+  "explorer_status": "ACCEPTED",
+  "execution_result": "ERROR"
  }
 ]
