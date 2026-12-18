@@ -554,5 +554,608 @@
   "recorded_at": "2026-12-11T07:06:18.768033+00:00",
   "explorer_status": "ACCEPTED",
   "execution_result": "ERROR"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 create_brief v1",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "create_brief",
+  "args": [
+   "briefbound-beta-03",
+   "Deliver a six-page company website with desktop and mobile layouts. Two rounds of layout revisions are included. Final delivery is in English only. The client s",
+   "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+   "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:48:50.816950+00:00",
+  "tx": "0xb4a8d48276d4620334257f14aac8280d6e34a4e40db73a2e3f5bbb9979c412fb",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:49:03.345890+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 client approve v1",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "approve_version",
+  "args": [
+   "briefbound-beta-03",
+   "1"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:49:03.347827+00:00",
+  "tx": "0xc31b797d467f8b2544befa5be6de9084aff31baed1136bbaf332dcf1a28e486a",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:49:15.389096+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 freelancer approve v1",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "approve_version",
+  "args": [
+   "briefbound-beta-03",
+   "1"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:49:15.391055+00:00",
+  "tx": "0x08c269426fc10d86e5a18a80eaf843914d2ad639513afa0091957c6a44841543",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:49:28.788888+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 adjudicate v1 #1",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "adjudicate",
+  "args": [
+   "briefbound-beta-03-v1-d1",
+   "briefbound-beta-03",
+   "1",
+   "Please tighten the mobile menu spacing and add a Vietnamese version."
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:49:28.865482+00:00",
+  "tx": "0x19e229b1db1c2956ae45f7b0dc86865bc7745348d69dc964e004dfb693218f10",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:50:02.375525+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "decision briefbound-beta-03-v1-d1",
+  "recorded_at": "2026-12-18T02:50:03.299415+00:00",
+  "decision_id": "briefbound-beta-03-v1-d1",
+  "items": [
+   {
+    "clause_id": "briefbound-beta-03:1:c1",
+    "label": "INCLUDED",
+    "reason": "Within the signed scope.",
+    "request_quote": "tighten the mobile menu spacing",
+    "requires_round": true,
+    "source_quote": "Deliver a six-page company website with desktop and mobile layouts."
+   },
+   {
+    "clause_id": "briefbound-beta-03:1:c3",
+    "label": "CHANGE_ORDER",
+    "reason": "Outside the signed scope or revision budget.",
+    "request_quote": "add a Vietnamese version",
+    "requires_round": false,
+    "source_quote": "Final delivery is in English only."
+   }
+  ],
+  "remaining_rounds_at_decision": 2
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 adjudicate v1 #2",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "adjudicate",
+  "args": [
+   "briefbound-beta-03-v1-d2",
+   "briefbound-beta-03",
+   "1",
+   "Please add online checkout and write product descriptions for forty items."
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:50:03.361459+00:00",
+  "tx": "0x81cf6becd221748dfbaa6735d7e0224c136e2ab76a4a1cfde84f0a9c2bdf221e",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:50:28.573818+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "decision briefbound-beta-03-v1-d2",
+  "recorded_at": "2026-12-18T02:50:29.773658+00:00",
+  "decision_id": "briefbound-beta-03-v1-d2",
+  "items": [
+   {
+    "clause_id": "briefbound-beta-03:1:c5",
+    "label": "CHANGE_ORDER",
+    "reason": "Outside the signed scope or revision budget.",
+    "request_quote": "Please add online checkout",
+    "requires_round": false,
+    "source_quote": "E-commerce checkout is not included."
+   },
+   {
+    "clause_id": "briefbound-beta-03:1:c4",
+    "label": "CHANGE_ORDER",
+    "reason": "Outside the signed scope or revision budget.",
+    "request_quote": "write product descriptions for forty items",
+    "requires_round": false,
+    "source_quote": "The client supplies all copy and photos."
+   }
+  ],
+  "remaining_rounds_at_decision": 2
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 adjudicate replay (expect rejection)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "adjudicate",
+  "args": [
+   "briefbound-beta-03-v1-d1",
+   "briefbound-beta-03",
+   "1",
+   "Please tighten the mobile menu spacing and add a Vietnamese version."
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "rejection",
+  "sent_at": "2026-12-18T02:50:29.776135+00:00",
+  "tx": "0xa5b847e741ec66017973ef515017010f5d35b43a6809d7e6f27b051420fdc150",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:50:43.676952+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 propose round r1 (freelancer)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "propose_round",
+  "args": [
+   "briefbound-beta-03-r1",
+   "briefbound-beta-03",
+   "1"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:50:43.682386+00:00",
+  "tx": "0x038496404414fcecd719dd2a4dd08a4f4464f53a52913771bca8a9921444a480",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:50:58.981134+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 proposer self-confirm round (expect rejection)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "confirm_round",
+  "args": [
+   "briefbound-beta-03-r1"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "rejection",
+  "sent_at": "2026-12-18T02:50:58.988996+00:00",
+  "tx": "0x8ea4ac612ef43e04005a10c12b2d94e3ae169b631faad1e3fb3bf53be07758e4",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:51:13.774342+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 confirm round r1 (client)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "confirm_round",
+  "args": [
+   "briefbound-beta-03-r1"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:51:13.782376+00:00",
+  "tx": "0x8f3eec843a7a1377cbf84121211cfec725728516e5e7a0cb4ccdfa8443b0caf8",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:51:30.166079+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 propose amendment v2",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "propose_amendment",
+  "args": [
+   "briefbound-beta-03",
+   "Deliver a six-page company website with desktop and mobile layouts. Two rounds of layout revisions are included. Final delivery is in English and Vietnamese. Th"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:51:31.872409+00:00",
+  "tx": "0x63ad2cf65106278efaca3e3e8446b4b2ad97819e20f92629b6d1ecafbe1cd4db",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:51:46.868600+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 client approve v2",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "approve_version",
+  "args": [
+   "briefbound-beta-03",
+   "2"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:51:46.873552+00:00",
+  "tx": "0xab0f86786bdf2e9e821c48198cba05272cc9ed143bec194339c5d3d3100552d9",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:52:02.567380+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 freelancer approve v2",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "approve_version",
+  "args": [
+   "briefbound-beta-03",
+   "2"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:52:02.573289+00:00",
+  "tx": "0xd0b46ba0b05effa30cc92f5dccd76152e4f875a0bda69242945764d4b9b32b94",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:52:16.989194+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-03 adjudicate v2 (same message as v1 #1)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "adjudicate",
+  "args": [
+   "briefbound-beta-03-v2-d1",
+   "briefbound-beta-03",
+   "2",
+   "Please tighten the mobile menu spacing and add a Vietnamese version."
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:52:16.998667+00:00",
+  "tx": "0xcf705cb91bd30b49f10178129349970e86e9539bc0a2d33e77ca3f3f3ea8554c",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:52:43.797716+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "decision briefbound-beta-03-v2-d1",
+  "recorded_at": "2026-12-18T02:52:45.299304+00:00",
+  "decision_id": "briefbound-beta-03-v2-d1",
+  "items": [
+   {
+    "clause_id": "briefbound-beta-03:2:c1",
+    "label": "INCLUDED",
+    "reason": "Within the signed scope.",
+    "request_quote": "tighten the mobile menu spacing",
+    "requires_round": true,
+    "source_quote": "Deliver a six-page company website with desktop and mobile layouts."
+   },
+   {
+    "clause_id": "briefbound-beta-03:2:c3",
+    "label": "INCLUDED",
+    "reason": "Within the signed scope.",
+    "request_quote": "add a Vietnamese version",
+    "requires_round": false,
+    "source_quote": "Final delivery is in English and Vietnamese."
+   }
+  ],
+  "remaining_rounds_at_decision": 1
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 create_brief v1",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "create_brief",
+  "args": [
+   "briefbound-beta-04",
+   "Produce a sixty-second product explainer video in English with burned-in captions. One revision round is included. The client provides the logo and all product ",
+   "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+   "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:52:46.694260+00:00",
+  "tx": "0x8f837025510bdb4e414868b04b473467a2bce7d422ac2241eecd886b19bc945e",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:53:01.079967+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 client approve v1",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "approve_version",
+  "args": [
+   "briefbound-beta-04",
+   "1"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:53:01.092020+00:00",
+  "tx": "0x9d43f5971e36844623e665f58da1e15dcf1a450a83535d127081155f55977119",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:53:16.493922+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 freelancer approve v1",
+  "contract": "0xF1680ca841121757D36943C49FF46e018FB02555",
+  "function": "approve_version",
+  "args": [
+   "briefbound-beta-04",
+   "1"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:53:16.507532+00:00",
+  "tx": "0x093569e35266b1375a7ae5d30c7ac0ee3a55baafffe62279bb49e708bd277132",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:53:25.280809+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 adjudicate v1 #1",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "adjudicate",
+  "args": [
+   "briefbound-beta-04-v1-d1",
+   "briefbound-beta-04",
+   "1",
+   "Please fix the caption timing and add a Spanish voice-over."
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:53:25.283144+00:00",
+  "tx": "0xb196f76c759f67f5d31c65dec50322ef6b8d6b795af8f44cb2b4269cd17e2474",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:54:56.505620+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "decision briefbound-beta-04-v1-d1",
+  "recorded_at": "2026-12-18T02:54:57.992352+00:00",
+  "decision_id": "briefbound-beta-04-v1-d1",
+  "items": [
+   {
+    "clause_id": "briefbound-beta-04:1:c1",
+    "label": "INCLUDED",
+    "reason": "Within the signed scope.",
+    "request_quote": "fix the caption timing",
+    "requires_round": false,
+    "source_quote": "Produce a sixty-second product explainer video in English with burned-in captions."
+   },
+   {
+    "clause_id": "briefbound-beta-04:1:c4",
+    "label": "CHANGE_ORDER",
+    "reason": "Outside the signed scope or revision budget.",
+    "request_quote": "add a Spanish voice-over.",
+    "requires_round": false,
+    "source_quote": "Voice-over in other languages is not included."
+   }
+  ],
+  "remaining_rounds_at_decision": -1
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 adjudicate v1 #2",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "adjudicate",
+  "args": [
+   "briefbound-beta-04-v1-d2",
+   "briefbound-beta-04",
+   "1",
+   "Please shoot new product footage and make a five-minute version."
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:54:57.997069+00:00",
+  "tx": "0x4ca4e809b71fd53f2a710b7bcece0c92bdf1b317c002cc37d25d57ba87a025f0",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:55:23.028692+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "decision briefbound-beta-04-v1-d2",
+  "recorded_at": "2026-12-18T02:55:24.009162+00:00",
+  "decision_id": "briefbound-beta-04-v1-d2",
+  "items": [
+   {
+    "clause_id": "briefbound-beta-04:1:c3",
+    "label": "CHANGE_ORDER",
+    "reason": "Outside the signed scope or revision budget.",
+    "request_quote": "Please shoot new product footage",
+    "requires_round": false,
+    "source_quote": "The client provides the logo and all product footage."
+   },
+   {
+    "clause_id": "briefbound-beta-04:1:c1",
+    "label": "CHANGE_ORDER",
+    "reason": "Outside the signed scope or revision budget.",
+    "request_quote": "and make a five-minute version.",
+    "requires_round": false,
+    "source_quote": "Produce a sixty-second product explainer video in English with burned-in captions."
+   }
+  ],
+  "remaining_rounds_at_decision": -1
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 adjudicate replay (expect rejection)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "adjudicate",
+  "args": [
+   "briefbound-beta-04-v1-d1",
+   "briefbound-beta-04",
+   "1",
+   "Please fix the caption timing and add a Spanish voice-over."
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "rejection",
+  "sent_at": "2026-12-18T02:55:24.012093+00:00",
+  "tx": "0xac0d03e524bf8abf6135b7decb00cfc81bf242eb64d8f3ff78e62d7c8f42c20f",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:55:36.137485+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 propose round r1 (freelancer)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "propose_round",
+  "args": [
+   "briefbound-beta-04-r1",
+   "briefbound-beta-04",
+   "1"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:55:36.140568+00:00",
+  "tx": "0x0bde48bf5d9081d423ccc623fc8003633dad956843a8aa41b6a6ff344e874e95",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:55:49.484607+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 proposer self-confirm round (expect rejection)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "confirm_round",
+  "args": [
+   "briefbound-beta-04-r1"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "rejection",
+  "sent_at": "2026-12-18T02:55:49.490991+00:00",
+  "tx": "0x25c816d5981ca912c9c6373a91c4ed92658b69aed60e35aecbe174185776d1a1",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:55:57.909544+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "BRIEFBOUND",
+  "label": "briefbound-beta-04 confirm round r1 (client)",
+  "contract": "0x12A3135aB8d18630c16eCc235EbCbD9679C78F46",
+  "function": "confirm_round",
+  "args": [
+   "briefbound-beta-04-r1"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:55:57.912781+00:00",
+  "tx": "0xbe3a11af351496a1a3e786e7f1ffe71a1af2b5cafd516a632bd3866ac634bcc1",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:56:11.324313+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
  }
 ]
